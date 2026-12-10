@@ -6,7 +6,7 @@
 
 ## 線上
 - 網址 https://eddiesu.github.io/lottery-board/ ，GitHub Pages 從 `main` 發布；repo 是 public。
-- 版本：CHANGELOG 第一版 v0.1.0，還沒打版本 tag。
+- 版本：v0.1.0（2026-12-10 補打 tag，對應 CHANGELOG 第一節）。
 - 最後一次發布是 2026-05-02 09:25（UTC），由 Factory-OT 的發布腳本推上來。
 
 ## 進行中
