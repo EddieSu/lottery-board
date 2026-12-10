@@ -1,0 +1,7 @@
+# 規格書設定。格式說明見同資料夾的 README.md。
+id: lottery-board
+title: 抽獎結果公開頁（lottery-board）
+subtitle: 由 Factory-OT 抽獎模組產生、經 GitHub Pages 發布的免登入抽獎結果頁，員工輸入工號查自己有沒有中獎
+owner: 資訊管理處
+language: zh-Hant
+database: none
